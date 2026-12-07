@@ -31,6 +31,16 @@
     <b>DFreds Module Template TS</b> is a FoundryVTT module template that uses Typescript and Vite for development.
 </p>
 
+## Overview
+
+Module Template TS is a GitHub template repository for starting a Foundry module
+written in Typescript. The build, type definitions, linting, and release workflow
+are already set up. Builds run through Vite, Foundry types come from an npm
+package, and the module is symlinked into a Foundry data folder for development.
+
+This is a template, so it cannot be installed as a module. Create a repository from
+it on GitHub and run the rename script to get started.
+
 ## Features
 
 - Full use of well-defined Foundry types from [@dfreds/foundry-types](https://www.npmjs.com/package/@dfreds/foundry-types), installed like any other dependency
