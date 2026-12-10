@@ -28,13 +28,13 @@
 </p>
 
 <p align="center">
-    <b>DFreds Module Template TS</b> is a FoundryVTT module template that uses Typescript and Vite for development.
+    <b>DFreds Module Template TS</b> is a Foundry VTT module template built with TypeScript and Vite.
 </p>
 
 ## Overview
 
 Module Template TS is a GitHub template repository for starting a Foundry module
-written in Typescript. The build, type definitions, linting, and release workflow
+written in TypeScript. The build, type definitions, linting, and release workflow
 are already set up. Builds run through Vite, Foundry types come from an npm
 package, and the module is symlinked into a Foundry data folder for development.
 
@@ -43,16 +43,15 @@ it on GitHub and run the rename script to get started.
 
 ## Features
 
-- Full use of well-defined Foundry types from [@dfreds/foundry-types](https://www.npmjs.com/package/@dfreds/foundry-types), installed like any other dependency
-- Symlink integration, so you aren't directly messing with the foundry data folder
-- Use of [nvm](https://github.com/nvm-sh/nvm) and npm for node and package management
-- Use of [vite](https://vite.dev/) for building
-- Commands to pack compendiums from JSON in git and unpack edits made in Foundry back to JSON
+- Foundry type definitions from [@dfreds/foundry-types](https://www.npmjs.com/package/@dfreds/foundry-types), installed as a standard dependency
+- Symlink integration so source files stay outside the Foundry data folder
+- [nvm](https://github.com/nvm-sh/nvm) and npm for Node and package management
+- [Vite](https://vite.dev/) for builds and dev serving
+- Commands to pack compendiums from JSON in git and unpack Foundry edits back to JSON
 - Commands to build for production, staging, or development
-- Commands to configure and run different versions of FoundryVTT
-- Tools to automatically rename the name of the module and enforce code linting
-- Powerful GitHub actions that handle releases, (optionally) posting updates to
-a Discord channel, and optionally publishing the release to Foundry
+- Commands to configure and launch different versions of Foundry VTT
+- Scripts to rename the module and run ESLint and Prettier
+- GitHub Actions workflows for creating releases, optionally posting updates to Discord, and optionally publishing releases to Foundry
 
 ## Getting Started
 
