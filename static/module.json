@@ -1,7 +1,7 @@
 {
     "id": "dfreds-module-template-ts",
     "title": "DFreds Module Template TS",
-    "description": "A FoundryVTT module template using Typescript",
+    "description": "A Foundry VTT module template using TypeScript.",
     "version": "1.0.0",
     "compatibility": {
         "minimum": 14,

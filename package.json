@@ -1,7 +1,7 @@
 {
     "name": "dfreds-module-template-ts",
     "version": "1.0.0",
-    "description": "A FoundryVTT module template using Typescript",
+    "description": "A Foundry VTT module template using TypeScript.",
     "private": true,
     "type": "module",
     "scripts": {
